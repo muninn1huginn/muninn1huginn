@@ -1,5 +1,5 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,20:001A0A,45:003B16,75:007A32,100:00FF41&height=230&section=header&text=SEO%20%C2%B7%20TECH%20%C2%B7%20AUTOMATION&fontSize=32&fontColor=98FF98&fontFamily=Roboto&animation=twinkling&fontAlignY=38&desc=Building%20systems%20%E2%80%A2%20Shipping%20software%20%E2%80%A2%20Learning%20by%20doing&descSize=13&descColor=B0DDBB&descAlignY=58" width="100%" />
+<div align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="SEO · Tech · Automation" />
 </div>
 
 <div align="center">
