@@ -1,1 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">SEO · TECH · AUTOMATION</title>
+  <desc id="desc">A minimal dark emerald technology banner with animated green light waves and subtle particles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030706"/>
+      <stop offset=".48" stop-color="#061b11"/>
+      <stop offset="1" stop-color="#020504"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="46%" r="58%">
+      <stop offset="0" stop-color="#00ff66" stop-opacity=".19"/>
+      <stop offset=".48" stop-color="#00a84f" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#00c957" stop-opacity=".42"/>
+      <stop offset=".72" stop-color="#65ff9b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ff66"/>
+      <stop offset="1" stop-color="#98ffb5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#6aff9a" stroke-opacity=".075" stroke-width=".7"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-100%" width="220%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="tinyGlow" x="-200%" y="-200%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="10"/></clipPath>
+  </defs>
 
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+    <rect width="1200" height="300" fill="url(#grid)" opacity=".55"/>
+
+    <!-- Quiet technical framing -->
+    <path d="M0 42H1200M0 258H1200" stroke="#48ff87" stroke-opacity=".12"/>
+    <path d="M70 42h88M1042 258h88" stroke="#00ff66" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M70 42v12M1130 246v12" stroke="#00ff66" stroke-opacity=".55"/>
+
+    <!-- Animated light ribbons -->
+    <g fill="none" stroke="url(#wave)" stroke-width="1.5" filter="url(#softGlow)">
+      <path d="M-80 214 C150 90 260 290 480 176 S830 65 1280 155" stroke-dasharray="9 13" opacity=".65">
+        <animate attributeName="stroke-dashoffset" values="0;-220" dur="18s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-100 236 C130 125 300 300 530 198 S900 90 1300 190" stroke-dasharray="3 10" opacity=".55">
+        <animate attributeName="stroke-dashoffset" values="0;190" dur="22s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-60 180 C170 60 330 245 560 150 S920 48 1260 130" stroke-dasharray="2 15" opacity=".4">
+        <animate attributeName="stroke-dashoffset" values="0;-260" dur="26s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Moving luminous point -->
+    <circle r="3" fill="#a8ffc2" filter="url(#tinyGlow)">
+      <animateMotion dur="13s" repeatCount="indefinite" path="M90 210 C260 100 390 260 570 174 S920 75 1110 150"/>
+    </circle>
+    <circle r="1.8" fill="#00ff66" filter="url(#tinyGlow)">
+      <animateMotion dur="17s" repeatCount="indefinite" path="M1110 205 C930 115 760 265 590 190 S270 95 90 170"/>
+    </circle>
+
+    <!-- Sparse particles -->
+    <g fill="#8dffad">
+      <circle cx="170" cy="105" r="1.5"><animate attributeName="opacity" values=".15;.9;.15" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="286" cy="224" r="1"><animate attributeName="opacity" values=".2;.8;.2" dur="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="850" cy="83" r="1.4"><animate attributeName="opacity" values=".1;.85;.1" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="218" r="1.2"><animate attributeName="opacity" values=".15;.8;.15" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="103" r="1"><animate attributeName="opacity" values=".1;.75;.1" dur="4.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Typography -->
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
+      <text x="600" y="132" fill="#d9ffe4" font-size="13" font-weight="500" letter-spacing="6" opacity=".78">BUILD  ·  AUTOMATE  ·  OPTIMIZE</text>
+      <text x="600" y="181" fill="#eaffef" font-size="37" font-weight="650" letter-spacing="2.2">SEO <tspan fill="#00ff66">·</tspan> TECH <tspan fill="#00ff66">·</tspan> AUTOMATION</text>
+      <rect x="520" y="201" width="160" height="1.5" rx="1" fill="url(#accent)"/>
+      <text x="600" y="230" fill="#a8cbb3" font-size="12" font-weight="400" letter-spacing="2.1">SEARCH SYSTEMS  /  SOFTWARE  /  INFRASTRUCTURE</text>
+    </g>
+
+    <!-- Slow breathing accent -->
+    <rect x="0" y="296" width="1200" height="4" fill="#00ff66" opacity=".65">
+      <animate attributeName="opacity" values=".25;.8;.25" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
