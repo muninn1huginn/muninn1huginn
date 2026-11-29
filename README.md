@@ -44,6 +44,10 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 
 ## 💼 Professional Experience
 
+<div align="center">
+  <img src="assets/experience-timeline.svg" width="100%" alt="Professional Experience Timeline" />
+</div>
+
 ### Seotica.pro — SEO & AI Developer
 *December 2025 – Present · Personal Project*
 
