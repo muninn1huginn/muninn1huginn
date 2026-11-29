@@ -1,0 +1,180 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07130E"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#11271C"/>
+      <stop offset="1" stop-color="#09150F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#1EAA60"/>
+      <stop offset=".5" stop-color="#8CFFAD"/>
+      <stop offset="1" stop-color="#1EAA60"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#1B4930" stroke-opacity=".24"/>
+      <circle cx="0" cy="0" r="1" fill="#4BE889" fill-opacity=".3"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif}
+      .title{font-size:27px;font-weight:750;fill:#E8F7ED;letter-spacing:1px}
+      .sub{font-size:12px;fill:#789687}
+      .label{font-size:11px;fill:#70E99A;font-weight:700;letter-spacing:2px}
+      .name{font-size:17px;fill:#E8F7ED;font-weight:700}
+      .desc{font-size:11px;fill:#91AA9B}
+      .symbol{font-size:23px;fill:#8DFFB0}
+      .panel{fill:url(#panel);stroke:#28563A;stroke-width:1}
+      .pulse{animation:pulse 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .flow{stroke-dasharray:5 12;animation:flow 5s linear infinite}
+      .scan{animation:scan 7s ease-in-out infinite}
+      .fade{animation:fade 1s ease-out both}
+      .d1{animation-delay:.15s}.d2{animation-delay:.3s}
+      .d3{animation-delay:.45s}.d4{animation-delay:.6s}
+      .d5{animation-delay:.75s}.d6{animation-delay:.9s}
+      .d7{animation-delay:1.05s}
+      @keyframes pulse{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+      @keyframes flow{to{stroke-dashoffset:-100}}
+      @keyframes scan{0%,100%{transform:translateY(0);opacity:.05}50%{transform:translateY(540px);opacity:.5}}
+      @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+      @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="760" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="760" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="758" rx="17" stroke="#28553B" stroke-opacity=".6"/>
+
+  <!-- Header -->
+  <text x="60" y="63" class="label">KNOWLEDGE / DEVELOPMENT</text>
+  <text x="60" y="105" class="title">CURRENTLY LEARNING</text>
+  <text x="62" y="132" class="sub">BUILDING PRACTICAL IT &amp; DEVOPS FOUNDATIONS</text>
+
+  <g transform="translate(1000 60)">
+    <rect width="140" height="34" rx="17" fill="#10291D" stroke="#286B44"/>
+    <circle cx="17" cy="17" r="4" fill="#65F59A" class="pulse" filter="url(#glow)"/>
+    <text x="30" y="21" font-size="10" font-weight="700" letter-spacing="1.2" fill="#9AFFB8">IN PROGRESS</text>
+  </g>
+
+  <!-- Connection paths -->
+  <g stroke="#287148" stroke-width="1.5" opacity=".65" fill="none">
+    <path d="M600 210V245"/>
+    <path d="M600 245H215V270"/>
+    <path d="M600 245H985V270"/>
+    <path d="M600 245V475"/>
+    <path d="M600 475H215V500"/>
+    <path d="M600 475H985V500"/>
+    <path d="M600 475V500"/>
+  </g>
+  <path d="M600 210V245H215V270M600 245H985V270M600 245V475H215V500M600 475H985V500M600 475V500"
+        stroke="#65F59A" stroke-width="1.5" stroke-dasharray="4 12" class="flow" fill="none"/>
+
+  <!-- Central node -->
+  <g>
+    <rect x="435" y="158" width="330" height="65" rx="12" fill="#10291C" stroke="#398B55"/>
+    <circle cx="465" cy="190" r="13" fill="#1B4B2D"/>
+    <path d="M459 190H471M465 184V196" stroke="#9BFFB5" stroke-width="2" stroke-linecap="round"/>
+    <text x="490" y="185" font-size="13" font-weight="700" fill="#DFFFE8">DEVOPS FOUNDATION</text>
+    <text x="490" y="203" font-size="10" fill="#83A895">LEARN · BUILD · EXPERIMENT</text>
+  </g>
+
+  <!-- Linux -->
+  <g class="fade">
+    <rect x="60" y="270" width="350" height="165" rx="13" class="panel"/>
+    <rect x="60" y="270" width="3" height="165" rx="1.5" fill="#65F59A"/>
+    <text x="85" y="310" class="symbol">🐧</text>
+    <text x="125" y="303" class="name">Linux</text>
+    <text x="125" y="324" class="desc">SYSTEM ADMINISTRATION</text>
+    <path d="M85 346H385" stroke="#27543A"/>
+    <text x="85" y="370" class="desc">Command line · Permissions · Users</text>
+    <text x="85" y="390" class="desc">Processes · systemd</text>
+    <rect x="85" y="405" width="112" height="4" rx="2" fill="#214A32"/>
+    <rect x="85" y="405" width="72" height="4" rx="2" fill="url(#accent)"/>
+    <circle cx="385" cy="294" r="4" fill="#65F59A" class="pulse"/>
+  </g>
+
+  <!-- Networking -->
+  <g class="fade d1">
+    <rect x="790" y="270" width="350" height="165" rx="13" class="panel"/>
+    <rect x="790" y="270" width="3" height="165" rx="1.5" fill="#65F59A"/>
+    <text x="815" y="310" class="symbol">🌐</text>
+    <text x="855" y="303" class="name">Networking</text>
+    <text x="855" y="324" class="desc">NETWORK FUNDAMENTALS</text>
+    <path d="M815 346H1115" stroke="#27543A"/>
+    <text x="815" y="370" class="desc">TCP/IP · DNS · HTTP · Routing</text>
+    <text x="815" y="390" class="desc">Network troubleshooting</text>
+    <rect x="815" y="405" width="112" height="4" rx="2" fill="#214A32"/>
+    <rect x="815" y="405" width="54" height="4" rx="2" fill="url(#accent)"/>
+    <circle cx="1115" cy="294" r="4" fill="#65F59A" class="pulse"/>
+  </g>
+
+  <!-- Docker -->
+  <g class="fade d2">
+    <rect x="60" y="500" width="350" height="165" rx="13" class="panel"/>
+    <rect x="60" y="500" width="3" height="165" rx="1.5" fill="#65F59A"/>
+    <text x="85" y="540" class="symbol">🐳</text>
+    <text x="125" y="533" class="name">Docker</text>
+    <text x="125" y="554" class="desc">CONTAINERIZATION</text>
+    <path d="M85 576H385" stroke="#27543A"/>
+    <text x="85" y="600" class="desc">Images · Containers · Volumes</text>
+    <text x="85" y="620" class="desc">Networking · Docker Compose</text>
+    <rect x="85" y="635" width="112" height="4" rx="2" fill="#214A32"/>
+    <rect x="85" y="635" width="42" height="4" rx="2" fill="url(#accent)"/>
+    <circle cx="385" cy="524" r="4" fill="#65F59A" class="pulse"/>
+  </g>
+
+  <!-- Python -->
+  <g class="fade d3">
+    <rect x="425" y="500" width="350" height="165" rx="13" class="panel"/>
+    <rect x="425" y="500" width="3" height="165" rx="1.5" fill="#65F59A"/>
+    <text x="450" y="540" class="symbol">🐍</text>
+    <text x="490" y="533" class="name">Python</text>
+    <text x="490" y="554" class="desc">SCRIPTING &amp; AUTOMATION</text>
+    <path d="M450 576H750" stroke="#27543A"/>
+    <text x="450" y="600" class="desc">Scripting · APIs</text>
+    <text x="450" y="620" class="desc">Task automation</text>
+    <rect x="450" y="635" width="112" height="4" rx="2" fill="#214A32"/>
+    <rect x="450" y="635" width="48" height="4" rx="2" fill="url(#accent)"/>
+    <circle cx="750" cy="524" r="4" fill="#65F59A" class="pulse"/>
+  </g>
+
+  <!-- DevOps -->
+  <g class="fade d4">
+    <rect x="790" y="500" width="350" height="165" rx="13" class="panel"/>
+    <rect x="790" y="500" width="3" height="165" rx="1.5" fill="#65F59A"/>
+    <text x="815" y="540" class="symbol">⚙</text>
+    <text x="855" y="533" class="name">DevOps</text>
+    <text x="855" y="554" class="desc">DELIVERY &amp; INFRASTRUCTURE</text>
+    <path d="M815 576H1115" stroke="#27543A"/>
+    <text x="815" y="600" class="desc">Git · CI/CD fundamentals</text>
+    <text x="815" y="620" class="desc">Deployment · Infrastructure</text>
+    <rect x="815" y="635" width="112" height="4" rx="2" fill="#214A32"/>
+    <rect x="815" y="635" width="32" height="4" rx="2" fill="url(#accent)"/>
+    <circle cx="1115" cy="524" r="4" fill="#65F59A" class="pulse"/>
+  </g>
+
+  <!-- Monitoring -->
+  <g class="fade d5">
+    <rect x="60" y="680" width="520" height="1" fill="#28563A"/>
+    <text x="60" y="710" class="label">OBSERVABILITY</text>
+    <text x="60" y="735" class="sub">Logs · Metrics · Service health · Monitoring</text>
+  </g>
+
+  <!-- Homelab -->
+  <g class="fade d6">
+    <rect x="620" y="680" width="520" height="1" fill="#28563A"/>
+    <text x="620" y="710" class="label">HOMELAB / HANDS-ON PRACTICE</text>
+    <text x="620" y="735" class="sub">Proxmox · Self-hosted services · System administration</text>
+  </g>
+
+  <!-- Scan effect -->
+  <g class="scan">
+    <path d="M60 160H1140" stroke="#65F59A" stroke-width="1" opacity=".35"/>
+  </g>
+</svg>
