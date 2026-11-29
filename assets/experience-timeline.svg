@@ -1,0 +1,153 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07120F"/>
+      <stop offset="1" stop-color="#030807"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B5FFB8"/>
+      <stop offset=".5" stop-color="#35E879"/>
+      <stop offset="1" stop-color="#0B9D58"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10251D"/>
+      <stop offset="1" stop-color="#09140F"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#173A2A" stroke-opacity=".25" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#35E879" fill-opacity=".3"/>
+    </pattern>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif}
+      .muted{fill:#789487}
+      .white{fill:#E9F7EF}
+      .green{fill:#65F59A}
+      .eyebrow{font-size:11px;letter-spacing:2.5px;font-weight:700}
+      .heading{font-size:27px;font-weight:750;letter-spacing:1px}
+      .company{font-size:20px;font-weight:700;fill:#E9F7EF}
+      .role{font-size:13px;fill:#A9C2B3}
+      .detail{font-size:11px;fill:#789487}
+      .line{stroke:#1C6844;stroke-width:2}
+      .card{fill:url(#card);stroke:#23553A;stroke-width:1}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+      .signal{stroke-dasharray:5 15;animation:flow 5s linear infinite}
+      .scan{animation:scan 6s ease-in-out infinite}
+      .reveal{animation:reveal 1s ease-out both}
+      .delay1{animation-delay:.2s}
+      .delay2{animation-delay:.45s}
+      .delay3{animation-delay:.7s}
+      .delay4{animation-delay:.95s}
+      @keyframes pulse{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+      @keyframes flow{to{stroke-dashoffset:-100}}
+      @keyframes scan{0%,100%{transform:translateY(0);opacity:.1}50%{transform:translateY(560px);opacity:.65}}
+      @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="760" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="760" rx="18" fill="url(#grid)"/>
+  <path d="M0 155H1200M0 735H1200" stroke="#1B4832" stroke-opacity=".55"/>
+  <path d="M0 0H1200V760H0Z" stroke="#28553C" stroke-opacity=".65"/>
+
+  <g opacity=".3">
+    <path d="M30 190H90L110 170H160M1040 80H1100L1120 100H1170" stroke="#35E879"/>
+    <path d="M30 660H80L100 640H145M1045 690H1100L1120 670H1170" stroke="#35E879"/>
+    <circle cx="160" cy="170" r="3" fill="#65F59A"/>
+    <circle cx="1040" cy="80" r="3" fill="#65F59A"/>
+  </g>
+
+  <g>
+    <text x="64" y="66" class="eyebrow green">CAREER / EXPERIENCE</text>
+    <text x="64" y="108" class="heading white">PROFESSIONAL JOURNEY</text>
+    <text x="66" y="133" class="detail">SEO · PRODUCT DEVELOPMENT · TECHNICAL STRATEGY</text>
+    <g transform="translate(1000 64)">
+      <rect width="136" height="32" rx="16" fill="#10291D" stroke="#2E8D56"/>
+      <circle cx="17" cy="16" r="4" fill="#65F59A" filter="url(#glow)"/>
+      <text x="30" y="20" font-size="10" font-weight="700" letter-spacing="1.4" fill="#8FFFB0">SYSTEM ONLINE</text>
+    </g>
+  </g>
+
+  <!-- Career timeline -->
+  <path d="M105 195V660" class="line" opacity=".7"/>
+  <path d="M105 195V660" stroke="url(#green)" stroke-width="2.5" class="signal" filter="url(#glow)"/>
+  <circle cx="105" cy="195" r="13" fill="#35E879" fill-opacity=".12" class="pulse"/>
+  <circle cx="105" cy="195" r="6" fill="#65F59A" filter="url(#glow)"/>
+  <circle cx="105" cy="390" r="6" fill="#65F59A"/>
+  <circle cx="105" cy="560" r="6" fill="#65F59A"/>
+
+  <!-- Current role -->
+  <g class="reveal">
+    <rect x="145" y="170" width="990" height="145" rx="14" class="card"/>
+    <rect x="145" y="170" width="4" height="145" rx="2" fill="#65F59A"/>
+    <rect x="165" y="190" width="48" height="48" rx="12" fill="#183A29" stroke="#4DDC82"/>
+    <path d="M189 201L201 206V216C201 225 195 230 189 233C183 230 177 225 177 216V206L189 201Z" stroke="#8BFFB0" stroke-width="1.7"/>
+    <path d="M184 216L188 220L195 212" stroke="#8BFFB0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="230" y="204" class="eyebrow green">CURRENT POSITION</text>
+    <text x="230" y="237" class="company">NDA Company</text>
+    <text x="230" y="261" class="role">Senior SEO Specialist</text>
+    <text x="230" y="287" class="detail">Confidential employer · Current</text>
+    <g transform="translate(1010 190)">
+      <rect width="96" height="27" rx="13.5" fill="#153D27" stroke="#3DAE69"/>
+      <circle cx="13" cy="13.5" r="3.5" fill="#65F59A" class="pulse"/>
+      <text x="25" y="18" font-size="10" font-weight="700" letter-spacing="1" fill="#9BFFB8">NOW</text>
+    </g>
+    <path d="M760 250H1080" stroke="#2B6845" stroke-dasharray="3 8" opacity=".7"/>
+    <text x="760" y="238" class="eyebrow muted">FOCUS</text>
+    <text x="760" y="273" font-size="12" fill="#B5D2C0">SEO strategy · Growth · Technical SEO</text>
+  </g>
+
+  <!-- Independent products branch -->
+  <g class="reveal delay1">
+    <text x="165" y="355" class="eyebrow green">INDEPENDENT PRODUCTS / BUILDING</text>
+    <path d="M105 390H145" stroke="#35E879" stroke-width="2"/>
+    <path d="M165 375V480" stroke="#286B43" stroke-width="1.5"/>
+    <path d="M165 405H190M165 465H190" stroke="#35E879" stroke-width="1.5"/>
+    <circle cx="165" cy="405" r="4" fill="#65F59A"/>
+    <circle cx="165" cy="465" r="4" fill="#65F59A"/>
+
+    <rect x="190" y="375" width="445" height="62" rx="10" class="card"/>
+    <rect x="190" y="375" width="3" height="62" rx="1.5" fill="#65F59A"/>
+    <image x="210" y="389" width="34" height="34" xlink:href="https://www.google.com/s2/favicons?domain=seotica.pro&amp;sz=128"/>
+    <text x="258" y="402" class="company" font-size="17">Seotica.pro</text>
+    <text x="258" y="422" class="detail">SEO SaaS · AI-assisted development</text>
+
+    <rect x="660" y="375" width="445" height="62" rx="10" class="card"/>
+    <rect x="660" y="375" width="3" height="62" rx="1.5" fill="#65F59A"/>
+    <image x="680" y="389" width="34" height="34" xlink:href="https://www.google.com/s2/favicons?domain=pbnify.net&amp;sz=128"/>
+    <text x="728" y="402" class="company" font-size="17">PBNify.net</text>
+    <text x="728" y="422" class="detail">PBN management · Workflow automation</text>
+  </g>
+
+  <!-- Previous experience -->
+  <g class="reveal delay2">
+    <text x="165" y="520" class="eyebrow muted">PREVIOUS EXPERIENCE</text>
+    <rect x="165" y="540" width="455" height="78" rx="10" class="card"/>
+    <image x="185" y="558" width="42" height="42" xlink:href="https://www.google.com/s2/favicons?domain=boosta.com&amp;sz=128"/>
+    <text x="245" y="570" class="company">Boosta</text>
+    <text x="245" y="591" class="role">SEO Specialist → Team Lead → Upper Middle SEO</text>
+    <text x="245" y="606" class="detail">Dec 2022 — Sep 2025</text>
+
+    <rect x="650" y="540" width="455" height="78" rx="10" class="card"/>
+    <image x="670" y="558" width="42" height="42" xlink:href="https://www.google.com/s2/favicons?domain=evoplay.com.ua&amp;sz=128"/>
+    <text x="730" y="570" class="company">EvoPlay</text>
+    <text x="730" y="591" class="role">SEO Specialist</text>
+    <text x="730" y="606" class="detail">Nov 2020 — Nov 2022</text>
+  </g>
+
+  <!-- Animated scanning beam -->
+  <g class="scan" opacity=".35">
+    <path d="M64 175H1136" stroke="#65F59A" stroke-width="1"/>
+    <path d="M64 175H1136" stroke="#65F59A" stroke-width="7" opacity=".12" filter="url(#glow)"/>
+  </g>
+
+  <g>
+    <text x="64" y="696" class="eyebrow muted">SEO ENGINEERING</text>
+    <text x="1136" y="696" text-anchor="end" class="eyebrow green">BUILD · OPTIMIZE · SCALE</text>
+  </g>
+</svg>
