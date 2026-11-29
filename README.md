@@ -114,7 +114,7 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 ## ⚙️ What I'm Building
 
 - **SEO SaaS — [Seotica.pro](https://seotica.pro):** Expanding the platform with new SEO tools and AI-assisted workflows.
-- **PBN Management — [PBNify](https://pbnify.net/):** Building tools and workflows for managing and automating private blog network operations.
+- **PBN Management — [PBNify.net](https://pbnify.net/):** Building tools and workflows for managing and automating private blog network operations.
 - **Self-Hosted Infrastructure:** Experimenting with Docker, virtualization and homelab services.
 - **Automation:** Building scripts and integrations to eliminate repetitive tasks.
 
