@@ -127,17 +127,7 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 My current focus is on building practical IT and DevOps foundations through hands-on projects and homelab experiments.
 
 <div align="center">
-
-| Topic | Learning Focus |
-|:---:|:---:|
-| 🐧 **Linux** | Command line, permissions, users, processes, systemd |
-| 🌐 **Networking** | TCP/IP, DNS, HTTP, routing and troubleshooting |
-| 🐳 **Docker** | Images, containers, volumes, networking and Compose |
-| 🐍 **Python** | Scripting, APIs and task automation |
-| ⚙️ **DevOps** | Git, CI/CD fundamentals, deployment and infrastructure |
-| 📊 **Monitoring** | Logs, metrics, service health and observability |
-| 🏠 **Homelab** | Proxmox, self-hosted services and system administration |
-
+  <img src="assets/currently-learning.svg" width="100%" alt="Currently Learning — DevOps Roadmap" />
 </div>
 
 <p align="center">
