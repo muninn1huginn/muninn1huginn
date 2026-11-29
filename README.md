@@ -111,6 +111,13 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
 </p>
 
+## ⚙️ What I'm Building
+
+- **SEO SaaS — [Seotica.pro](https://seotica.pro):** Expanding the platform with new SEO tools and AI-assisted workflows.
+- **PBN Management — [PBNify](https://pbnify.net/):** Building tools and workflows for managing and automating private blog network operations.
+- **Self-Hosted Infrastructure:** Experimenting with Docker, virtualization and homelab services.
+- **Automation:** Building scripts and integrations to eliminate repetitive tasks.
+
 ## 🌱 Currently Learning
 
 My current focus is on building practical IT and DevOps foundations through hands-on projects and homelab experiments.
