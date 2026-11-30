@@ -152,5 +152,5 @@ I'm always open to connecting with people interested in SEO, software developmen
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B16,100:000000&height=110&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="" />
 </div>
