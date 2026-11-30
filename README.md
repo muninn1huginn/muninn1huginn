@@ -3,8 +3,10 @@
 </div>
 
 <div align="center">
-
-**SEO & Technical SEO · SaaS Developer · Linux & Infrastructure**
+  
+<div align="center">
+  <img src="assets/roles.svg" width="100%" alt="Technical SEO, Python, Docker, Linux, DevOps" />
+</div>
 
 <br/>
 
