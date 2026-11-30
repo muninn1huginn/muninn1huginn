@@ -24,11 +24,9 @@ Building software, automating workflows and exploring infrastructure through han
 
 ## 👨‍💻 About Me
 
-I'm a technology-oriented professional with a background in **SEO, team leadership and SaaS development**.
-
-Over the years, I've worked with large-scale websites, technical SEO, website infrastructure, automation and international projects. I also independently built and launched **Seotica.pro**, an SEO SaaS platform, using AI-assisted development.
-
-Outside of SEO and software development, I'm expanding my skills in Linux, networking, system administration and DevOps through hands-on homelab projects.
+<div align="center">
+  <img src="assets/about-terminal.svg" width="100%" alt="About me" />
+</div>
 
 **What I'm interested in:**
 
