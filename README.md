@@ -48,30 +48,6 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
   <img src="assets/experience-timeline.svg" width="100%" alt="Professional Experience Timeline" />
 </div>
 
-### Seotica.pro — SEO & AI Developer
-*December 2025 – Present · Personal Project*
-
-- Designed and launched an SEO SaaS platform independently, from concept to production, using AI-assisted development.
-- Built tools for SERP analysis, keyword clustering, AI-assisted content briefs, link building and technical SEO audits of up to 100,000 pages.
-- Designed modular workflows with role-based access for SEO specialists, copywriters and link builders.
-
-### Boosta — SEO Specialist → Team Lead → Upper Middle SEO
-*December 2022 – September 2025*
-
-- Managed a team of 3 specialists, coordinating sprint planning, task distribution, deadlines and deliverables.
-- Managed international SEO projects across 5 markets, covering technical SEO, crawling, indexing and hreflang.
-- Performed technical audits using Screaming Frog and server log analysis.
-- Worked with developers on technical requirements for indexing, website performance and structured data.
-- Managed PBN infrastructure with up to 100 domains.
-
-### EvoPlay — SEO Specialist
-*November 2020 – November 2022*
-
-- Launched and optimized websites from scratch, including technical configuration, architecture and indexing.
-- Managed PBN infrastructure consisting of 200–300 websites.
-- Worked with domain acquisition, historical analysis, backlink profiles and website restoration.
-- Developed experience in large-scale website management and technical SEO.
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
 </p>
