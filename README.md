@@ -19,7 +19,7 @@ Building software, automating workflows and exploring infrastructure through han
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4&section=header" width="100%" alt="" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 👨‍💻 About Me
@@ -39,7 +39,7 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 - 🏠 **Homelab:** Virtualization, NAS, self-hosted services and home automation.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 💼 Professional Experience
@@ -49,7 +49,7 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 🛠️ Tech Stack & Tools
@@ -88,7 +88,7 @@ Outside of SEO and software development, I'm expanding my skills in Linux, netwo
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## ⚙️ What I'm Building
@@ -107,7 +107,7 @@ My current focus is on building practical IT and DevOps foundations through hand
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 📊 GitHub Statistics
@@ -133,7 +133,7 @@ My current focus is on building practical IT and DevOps foundations through hand
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,20:003B16,50:00FF41,80:003B16,100:000000&height=4" width="100%" alt="" />
+ <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 🤝 Let's Connect
