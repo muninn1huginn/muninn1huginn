@@ -90,7 +90,7 @@ Building software, automating workflows and exploring infrastructure through han
 
 | Device | Role | Specs | OS |
 |---|---|---|---|
-| Lenovo P3 Tiny ×2 | Proxmox nodes (production + lab) | i7-14700 · 96 GB RAM · NVMe per node | Proxmox VE |
+| Lenovo P3 Tiny ×2 | Proxmox nodes (production + lab) | i7-14700 · 96 GB RAM · 1 TB NVMe per node | Proxmox VE |
 | NAS Q670 | Primary storage | i5-13600T · 32 GB RAM · ~28 TB HDD + ~6 TB SSD (ZFS RAIDZ1) | TrueNAS SCALE |
 | Raspberry Pi 5 | Home Assistant | 8 GB RAM · 250 GB NVMe | Home Assistant OS |
 | Raspberry Pi 5 | Proxmox node (PXVIRT) | 8 GB RAM · 500 GB NVMe | PXVIRT |
