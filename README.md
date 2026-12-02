@@ -82,7 +82,6 @@ Building software, automating workflows and exploring infrastructure through han
 <div align="center">
   <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
   <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&logo=truenas&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenZFS-1E3A8A?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" />
   <img src="https://img.shields.io/badge/Zigbee-EB0443?style=for-the-badge&logo=zigbee&logoColor=white" />
   <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
@@ -104,6 +103,12 @@ Building software, automating workflows and exploring infrastructure through han
 | PowerWalker VFI 1000 AT | UPS | | |
 
 **🟡 Planned:** ASUS GX10 AI workstation, UGREEN DXP2800 backup NAS.
+
+<div align="center">
+  <img src="assets/homelab-rack.jpg" width="60%" alt="My homelab rack" />
+  <br/>
+  <sub>My DeskPi RackMate T2 rack: Proxmox nodes, NAS, Raspberry Pi and MikroTik networking</sub>
+</div>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
