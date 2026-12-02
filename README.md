@@ -68,7 +68,7 @@ Building software, automating workflows and exploring infrastructure through han
 ### 💻 Development & Automation
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,bash,git,github" />
 </div>
 
 ### 🐧 Linux & Infrastructure
