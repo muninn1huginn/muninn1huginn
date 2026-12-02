@@ -136,9 +136,8 @@ My current focus is on building practical IT and DevOps foundations through hand
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonic0x&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00A86B&text_color=C9D1D9&include_all_commits=true" />
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonic0x&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8&cache_seconds=86400" />
+  <img height="165" src="profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="165" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </div>
 
 <div align="center">
