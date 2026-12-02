@@ -136,22 +136,22 @@ My current focus is on building practical IT and DevOps foundations through hand
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muninn1huginn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00A86B&text_color=C9D1D9&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonic0x&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00A86B&text_color=C9D1D9&include_all_commits=true" />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muninn1huginn&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8&cache_seconds=86400" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonic0x&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8&cache_seconds=86400" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=muninn1huginn&hide_border=true&background=0D1117&ring=00FF41&fire=00A86B&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E" />
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=sonic0x&hide_border=true&background=0D1117&ring=00FF41&fire=00A86B&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E" />
 </div>
 
 ## 🐍 Contribution Activity
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muninn1huginn/muninn1huginn/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muninn1huginn/muninn1huginn/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/muninn1huginn/muninn1huginn/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonic0x/sonic0x/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sonic0x/sonic0x/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/sonic0x/sonic0x/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
 
