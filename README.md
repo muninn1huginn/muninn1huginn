@@ -97,7 +97,6 @@ Building software, automating workflows and exploring infrastructure through han
 | Raspberry Pi 5 | Home Assistant | 8 GB RAM · 250 GB NVMe | Home Assistant OS |
 | Raspberry Pi 5 | Proxmox node (PXVIRT) | 8 GB RAM · 500 GB NVMe | PXVIRT |
 | SLZB-MR5U | Zigbee coordinator | IoT / smart home | Zigbee |
-| MikroTik hAP ax² | Router / firewall | RouterOS | RouterOS |
 | MikroTik CSS610 | Managed switch | 8× GbE + 2× SFP+ | SwitchOS Lite |
 | MikroTik cAP ac | Wi-Fi access point | | RouterOS |
 | PowerWalker VFI 1000 AT | UPS | | |
