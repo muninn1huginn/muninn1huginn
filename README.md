@@ -66,7 +66,7 @@ Building software, automating workflows and exploring infrastructure through han
 ### 💻 Development & Automation
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,bash,git,github&theme=dark" />
 </div>
 
 ### 🐧 Linux & Infrastructure
@@ -120,10 +120,10 @@ Building software, automating workflows and exploring infrastructure through han
 
 ## 🌱 Currently Learning
 
-My current focus is on building practical IT and DevOps foundations through hands-on projects and homelab experiments.
+Practical DevOps through my own infrastructure: **IaC** (Terraform, Ansible), **containers** (Docker), **networking** (VLANs, firewall) and **storage** (ZFS, backups).
 
 <div align="center">
-  <img src="assets/currently-learning.svg" width="100%" alt="Currently Learning — DevOps Roadmap" />
+  <img src="assets/currently-learning.svg" width="100%" alt="Currently Learning — Roadmap" />
 </div>
 
 <p align="center">
